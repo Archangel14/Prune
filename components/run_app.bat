@@ -1,6 +1,10 @@
 @echo off
-echo Starting Telegram Bulk Leave Manager GUI...
+setlocal
+echo Starting Prune (Console Debug Mode)...
 cd /d "%~dp0"
-call .\.venv\Scripts\activate.bat
-python telegram_manager_app.py
+if exist "..\.venv\Scripts\python.exe" (
+    "..\.venv\Scripts\python.exe" prune_app.py
+) else (
+    python prune_app.py
+)
 pause

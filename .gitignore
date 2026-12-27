@@ -5,13 +5,20 @@
 *.session
 *.session-journal
 
+# Execution Audit Logs
+logs/
+
+# Generated Machine-Specific Launchers
+*.lnk
+Launch App.vbs
+
 # Python
 __pycache__/
 *.pyc
 .venv/
 venv/
 
-# CSV Output
+# Legacy CSV Output
 telegram_chats_triage.csv
 
 # IDE Settings
